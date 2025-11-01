@@ -89,7 +89,6 @@ The database schema follows a normalized and scalable design with key relationsh
 * Shipping
 * Inventory
 
-📌 **[View ER Diagram](./ER_Diagram.png)**
 
 ---
 
@@ -160,6 +159,7 @@ The API supports full **CRUD operations** for:
 * Products
 * Cart
 * Orders
+* Payments
 * Shipping
 * Admin Operations
 
